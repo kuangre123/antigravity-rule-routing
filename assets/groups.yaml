@@ -1,0 +1,12 @@
+# Clash Verge Rev -> current subscription -> Edit proxy groups -> Advanced
+# Replace SG-01 and SG-02 with exact existing node names.
+prepend:
+  - name: 谷歌服务
+    type: select
+    include-all-proxies: true
+    filter: '^(?:SG-01|SG-02)$'
+    empty-fallback: REJECT
+
+append: []
+delete:
+  - 谷歌服务

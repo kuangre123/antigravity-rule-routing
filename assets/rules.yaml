@@ -1,0 +1,11 @@
+# Clash Verge Rev -> current subscription -> Edit rules -> Advanced
+prepend:
+  - 'DOMAIN,daily-cloudcode-pa.googleapis.com,谷歌服务'
+  - 'DOMAIN,accounts.google.com,谷歌服务'
+  - 'DOMAIN,oauth2.googleapis.com,谷歌服务'
+  - 'DOMAIN-SUFFIX,antigravity.google,谷歌服务'
+  - 'GEOSITE,google,谷歌服务'
+  - 'AND,((DOMAIN-REGEX,^$),(DST-PORT,443),(IP-ASN,15169,no-resolve)),谷歌服务'
+
+append: []
+delete: []

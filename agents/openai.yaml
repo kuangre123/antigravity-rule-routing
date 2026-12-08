@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 规则模式分流"
+  short_description: "配置 Clash Verge 与 Mihomo 规则分流，验证 Google 登录和反重力后台请求"
+  default_prompt: "使用 $antigravity-rule-routing 检查并配置反重力的规则模式分流。"
